@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-16T00:48:04+00:00",
- "totale": 1249,
- "nuovi_oggi": 5,
+ "aggiornato": "2026-12-16T15:39:00+00:00",
+ "totale": 1261,
+ "nuovi_oggi": 12,
  "fonti": [
   {
    "id": "csvnet",
@@ -13,21 +13,21 @@
    "via": "html https://www.csvnet.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.9,
+   "secondi": 2.0,
    "ultimo_ok": "2026-12-16"
   },
   {
    "id": "cantiere-terzo-settore",
    "nome": "Cantiere Terzo Settore",
    "blocco": "aggregatori",
-   "stato": "errore",
-   "trovati": 0,
+   "stato": "ok",
+   "trovati": 10,
    "nuovi": 0,
-   "via": null,
-   "errore": "html: ReadTimeout: HTTPSConnectionPool(host='www.cantiereterzosettore.it', port=443): Read timed out. (read timeout=30)",
+   "via": "rss https://www.cantiereterzosettore.it/feed/",
+   "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 129.2,
-   "ultimo_ok": "2026-12-14"
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-16"
   },
   {
    "id": "confcooperative-sicilia",
@@ -50,9 +50,9 @@
    "trovati": 0,
    "nuovi": 0,
    "via": null,
-   "errore": "html: HTTPError: 403 Client Error: Forbidden for url: https://www.fasi.biz/",
+   "errore": "html: HTTPError: 502 Server Error: Bad Gateway for url: https://www.fasi.biz/",
    "controllato": "2026-12-16",
-   "secondi": 8.8,
+   "secondi": 44.6,
    "ultimo_ok": null
   },
   {
@@ -65,7 +65,7 @@
    "via": null,
    "errore": "html: HTTPError: 403 Client Error: Forbidden for url: https://italianonprofit.it/bandi/",
    "controllato": "2026-12-16",
-   "secondi": 8.4,
+   "secondi": 8.3,
    "ultimo_ok": null
   },
   {
@@ -78,7 +78,7 @@
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.legacoopsicilia.coop', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.legac",
    "controllato": "2026-12-16",
-   "secondi": 8.0,
+   "secondi": 8.1,
    "ultimo_ok": null
   },
   {
@@ -87,11 +87,11 @@
    "blocco": "fondi",
    "stato": "ok",
    "trovati": 20,
-   "nuovi": 0,
+   "nuovi": 2,
    "via": "html https://www.fonter.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.6,
+   "secondi": 0.4,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -104,7 +104,7 @@
    "via": "html https://www.fonarcom.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.8,
+   "secondi": 2.3,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -117,7 +117,7 @@
    "via": "rss https://www.foncoop.coop/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.3,
+   "secondi": 1.4,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -130,7 +130,7 @@
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.fondimpresa.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fondimpresa",
    "controllato": "2026-12-16",
-   "secondi": 64.4,
+   "secondi": 64.5,
    "ultimo_ok": "2026-11-08"
   },
   {
@@ -143,7 +143,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 0.6,
+   "secondi": 0.8,
    "ultimo_ok": null
   },
   {
@@ -156,7 +156,7 @@
    "via": "html https://www.fondoprofessioni.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 3.1,
+   "secondi": 2.4,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -169,7 +169,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 2.8,
+   "secondi": 2.5,
    "ultimo_ok": "2026-09-30"
   },
   {
@@ -182,7 +182,7 @@
    "via": "html https://www.formatemp.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.8,
+   "secondi": 0.9,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -195,7 +195,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 2.0,
+   "secondi": 2.9,
    "ultimo_ok": null
   },
   {
@@ -208,7 +208,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 1.1,
+   "secondi": 4.7,
    "ultimo_ok": null
   },
   {
@@ -221,7 +221,7 @@
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.cassaammende.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.cassaammen",
    "controllato": "2026-12-16",
-   "secondi": 4.1,
+   "secondi": 4.2,
    "ultimo_ok": null
   },
   {
@@ -234,7 +234,7 @@
    "via": "html https://www.pariopportunita.gov.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 28.3,
+   "secondi": 7.1,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -247,7 +247,7 @@
    "via": "html https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 2.8,
+   "secondi": 0.8,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -260,7 +260,7 @@
    "via": "rss https://www.fondazioneconilsud.it/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.2,
+   "secondi": 4.7,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -273,7 +273,7 @@
    "via": "rss https://www.fondorepubblicadigitale.it/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.8,
+   "secondi": 1.0,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -286,7 +286,7 @@
    "via": null,
    "errore": "html: SSLError: HTTPSConnectionPool(host='www.formez.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_",
    "controllato": "2026-12-16",
-   "secondi": 9.1,
+   "secondi": 10.0,
    "ultimo_ok": null
   },
   {
@@ -299,7 +299,7 @@
    "via": "html https://www.inapp.gov.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.1,
+   "secondi": 1.8,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -308,11 +308,11 @@
    "blocco": "nazionale",
    "stato": "ok",
    "trovati": 10,
-   "nuovi": 1,
+   "nuovi": 0,
    "via": "rss https://www.conibambini.org/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.6,
+   "secondi": 0.9,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -325,7 +325,7 @@
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://www.invitalia.it/chi-siamo/cosa-facciamo",
    "controllato": "2026-12-16",
-   "secondi": 5.9,
+   "secondi": 5.8,
    "ultimo_ok": null
   },
   {
@@ -338,21 +338,21 @@
    "via": "html https://www.made-cc.eu/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 3.3,
+   "secondi": 2.3,
    "ultimo_ok": "2026-12-16"
   },
   {
    "id": "mimit",
    "nome": "MIMIT – Incentivi",
    "blocco": "nazionale",
-   "stato": "errore",
-   "trovati": 0,
-   "nuovi": 0,
-   "via": null,
-   "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.mimit.gov.it', port=443): Max retries exceeded with url: /it/incentivi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m",
+   "stato": "ok",
+   "trovati": 15,
+   "nuovi": 1,
+   "via": "html https://www.mimit.gov.it/it/incentivi",
+   "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 64.4,
-   "ultimo_ok": "2026-12-14"
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-16"
   },
   {
    "id": "min-lavoro",
@@ -364,7 +364,7 @@
    "via": "html https://www.lavoro.gov.it/notizie",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.2,
+   "secondi": 0.8,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -372,12 +372,12 @@
    "nome": "Ministero dell'Istruzione e del Merito – Bandi e avvisi",
    "blocco": "nazionale",
    "stato": "ok",
-   "trovati": 2,
-   "nuovi": 0,
+   "trovati": 3,
+   "nuovi": 1,
    "via": "html https://www.mim.gov.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 5.2,
+   "secondi": 5.4,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -390,7 +390,7 @@
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://www.lavoro.gov.it/temi-e-priorita/europa-e-fondi-europei/focus-on/pn-inclusione-2021-2027",
    "controllato": "2026-12-16",
-   "secondi": 8.1,
+   "secondi": 7.1,
    "ultimo_ok": null
   },
   {
@@ -399,7 +399,7 @@
    "blocco": "nazionale",
    "stato": "ok",
    "trovati": 4,
-   "nuovi": 1,
+   "nuovi": 0,
    "via": "html https://www.puntoimpresadigitale.camcom.it/",
    "errore": null,
    "controllato": "2026-12-16",
@@ -416,7 +416,7 @@
    "via": "html https://www.sviluppolavoroitalia.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.0,
+   "secondi": 1.2,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -429,7 +429,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 5.7,
+   "secondi": 6.6,
    "ultimo_ok": "2026-12-01"
   },
   {
@@ -442,7 +442,7 @@
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.pa.camcom.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pa.camcom.it'",
    "controllato": "2026-12-16",
-   "secondi": 64.2,
+   "secondi": 64.7,
    "ultimo_ok": null
   },
   {
@@ -455,7 +455,7 @@
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.ct.camcom.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ct.camcom",
    "controllato": "2026-12-16",
-   "secondi": 4.2,
+   "secondi": 4.9,
    "ultimo_ok": null
   },
   {
@@ -464,7 +464,7 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 10,
-   "nuovi": 1,
+   "nuovi": 0,
    "via": "rss https://www.cesvop.org/feed/",
    "errore": null,
    "controllato": "2026-12-16",
@@ -481,7 +481,7 @@
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.euroinfosicilia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.euroinf",
    "controllato": "2026-12-16",
-   "secondi": 128.3,
+   "secondi": 128.8,
    "ultimo_ok": "2026-12-09"
   },
   {
@@ -494,7 +494,7 @@
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.gurs.regione.sicilia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gu",
    "controllato": "2026-12-16",
-   "secondi": 64.2,
+   "secondi": 64.5,
    "ultimo_ok": null
   },
   {
@@ -503,11 +503,11 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 11,
-   "nuovi": 0,
+   "nuovi": 1,
    "via": "html https://www.lazioeuropa.it/bandi/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.7,
+   "secondi": 0.6,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -520,7 +520,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 1.2,
+   "secondi": 0.6,
    "ultimo_ok": null
   },
   {
@@ -533,34 +533,34 @@
    "via": "rss https://www.psrsicilia.it/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.5,
+   "secondi": 0.6,
    "ultimo_ok": "2026-12-16"
   },
   {
    "id": "lazio-formazione",
    "nome": "Regione Lazio – Formazione",
    "blocco": "regionale",
-   "stato": "errore",
-   "trovati": 0,
+   "stato": "ok",
+   "trovati": 6,
    "nuovi": 0,
-   "via": null,
-   "errore": "html: HTTPError: 403 Client Error: Forbidden for url: https://www.regione.lazio.it/cittadini/formazione",
+   "via": "html https://www.regione.lazio.it/cittadini/formazione",
+   "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 4.3,
-   "ultimo_ok": "2026-12-14"
+   "secondi": 0.7,
+   "ultimo_ok": "2026-12-16"
   },
   {
    "id": "lazio-lavoro",
    "nome": "Regione Lazio – Lavoro",
    "blocco": "regionale",
-   "stato": "errore",
-   "trovati": 0,
-   "nuovi": 0,
-   "via": null,
-   "errore": "html: HTTPError: 403 Client Error: Forbidden for url: https://www.regione.lazio.it/cittadini/lavoro",
+   "stato": "ok",
+   "trovati": 6,
+   "nuovi": 2,
+   "via": "html https://www.regione.lazio.it/cittadini/lavoro",
+   "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 4.2,
-   "ultimo_ok": "2026-12-14"
+   "secondi": 0.6,
+   "ultimo_ok": "2026-12-16"
   },
   {
    "id": "sic-attivita-produttive",
@@ -572,7 +572,7 @@
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
    "controllato": "2026-12-16",
-   "secondi": 0.9,
+   "secondi": 1.0,
    "ultimo_ok": "2026-11-25"
   },
   {
@@ -581,11 +581,11 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 2,
-   "nuovi": 1,
+   "nuovi": 2,
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-famiglia-politiche-sociali",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.9,
+   "secondi": 1.1,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -593,12 +593,12 @@
    "nome": "Regione Siciliana – Dip. Formazione Professionale",
    "blocco": "regionale",
    "stato": "ok",
-   "trovati": 1,
-   "nuovi": 0,
+   "trovati": 2,
+   "nuovi": 1,
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-istruzione-formazione-professionale/dipartimento-formazione-professionale",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 1.2,
+   "secondi": 1.0,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -611,7 +611,7 @@
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-lavoro-impiego-orientamento-servizi-attivita-formative",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.9,
+   "secondi": 1.9,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -619,26 +619,26 @@
    "nome": "Sicilia FSE+ 2021-2027",
    "blocco": "regionale",
    "stato": "ok",
-   "trovati": 4,
+   "trovati": 3,
    "nuovi": 0,
    "via": "html https://www.sicilia-fse.it/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 6.2,
+   "secondi": 6.4,
    "ultimo_ok": "2026-12-16"
   },
   {
    "id": "agenzia-giovani",
    "nome": "Agenzia Nazionale per i Giovani",
    "blocco": "ue",
-   "stato": "errore",
-   "trovati": 0,
-   "nuovi": 0,
-   "via": null,
-   "errore": "html: ConnectionError: HTTPSConnectionPool(host='agenziagiovani.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='agenziagiovani.it",
+   "stato": "ok",
+   "trovati": 6,
+   "nuovi": 1,
+   "via": "rss https://agenziagiovani.it/feed/",
+   "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 89.0,
-   "ultimo_ok": "2026-12-14"
+   "secondi": 1.1,
+   "ultimo_ok": "2026-12-16"
   },
   {
    "id": "erasmusplus-indire",
@@ -650,7 +650,7 @@
    "via": "rss https://www.erasmusplus.it/feed/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 3.8,
+   "secondi": 4.6,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -663,7 +663,7 @@
    "via": null,
    "errore": "ft: HTTPError: 500 Server Error: Internal Server Error for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=%2A%2A%2A&pageSize=100&pageNumber=1",
    "controllato": "2026-12-16",
-   "secondi": 0.4,
+   "secondi": 0.5,
    "ultimo_ok": null
   },
   {
@@ -676,7 +676,7 @@
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://interreg-euro-med.eu/en/calls/",
    "controllato": "2026-12-16",
-   "secondi": 6.5,
+   "secondi": 6.3,
    "ultimo_ok": null
   },
   {
@@ -689,7 +689,7 @@
    "via": "html https://italiamalta.eu/",
    "errore": null,
    "controllato": "2026-12-16",
-   "secondi": 0.9,
+   "secondi": 0.7,
    "ultimo_ok": "2026-12-16"
   },
   {
@@ -702,7 +702,7 @@
    "via": null,
    "errore": "html: SSLError: HTTPSConnectionPool(host='www.enicbcmed.eu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING]",
    "controllato": "2026-12-16",
-   "secondi": 4.7,
+   "secondi": 5.7,
    "ultimo_ok": null
   }
  ],
@@ -731,6 +731,75 @@
    "note": ""
   },
   {
+   "id": "ce2bdc0144b4",
+   "titolo": "Approvazione dell’Avviso pubblico per l’avviamento al lavoro delle persone con disabilità art. 1 L. 68/99 presso datori di lavoro pubblici e privati. Vari profili professionali – Anno 2026",
+   "url": "https://www.regione.lazio.it/notizie/lavoro/Approvazione-Avviso-pubblico-avviamento-lavoro%20-persone-disabilita-art-1-68-99presso-datori-lavoro-pubblici-privati-Vari-profili-professionali-Anno-2026",
+   "sommario": "Approvazione dell’Avviso pubblico per l’avviamento al lavoro delle persone con disabilità art. 1 L. 68/99 presso datori di lavoro pubblici e privati. Vari profili professionali – Anno 2026 Formazione della graduatoria riservata alle persone con disabilità iscritte negli elenchi di cui all’art. 8 della Legge 68/99 per l’ambito territoriale della Città Metropolitana di Roma Capitale Leggi di più",
+   "fonte_id": "lazio-lavoro",
+   "fonte": "Regione Lazio – Lavoro",
+   "ente": "Regione Lazio",
+   "blocco": "regionale",
+   "territorio": "lazio",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 9,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Terzo settore / sociale"
+   ],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "1dd683114607",
+   "titolo": "COMUNICATO Avviso n. 12/2024 PR Sicilia FSE+ 2021-2027",
+   "url": "https://www.regione.sicilia.it/la-regione-informa/comunicato-avviso-n-122024-pr-sicilia-fse-2021-2027",
+   "sommario": "Notizie 16 /12/ 2026 COMUNICATO Avviso n. 12/2024 PR Sicilia FSE+ 2021-2027 Avviso n. 12/2024 PR Sicilia FSE+ 2021-2027 per la presentazione di operazioni per l’inserimento socio-lavorativo dei soggetti in esecuzione penale Leggi di più",
+   "fonte_id": "sic-famiglia",
+   "fonte": "Regione Siciliana – Dip. Famiglia e Politiche Sociali",
+   "ente": "Regione Siciliana",
+   "blocco": "regionale",
+   "territorio": "sicilia",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 7,
+   "pertinenza": "alta",
+   "categorie": [
+    "Terzo settore / sociale",
+    "Europa"
+   ],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "3b70b37d0767",
+   "titolo": "Approvata ufficialmente la partecipazione della Svizzera ad Erasmus+ dal 2027",
+   "url": "https://www.erasmusplus.it/news/programma/approvata-ufficialmente-la-partecipazione-della-svizzera-ad-erasmus-dal-2027/",
+   "sommario": "A partire dal 1° gennaio 2027, la Svizzera sarà pienamente associata al programma europeo Erasmus+. Il Parlamento elvetico ha approvato il finanziamento per la partecipazione al programma Erasmus+ per il 2027: dal 1° gennaio 2027 la Svizzera sarà quindi pienamente associata al programma dell’Unione per la formazione, la gioventù e lo sport. Gli istituti e […] L'articolo Approvata ufficialmente la partecipazione della Svizzera ad Erasmus+ dal 2027 proviene da Erasmusplus .",
+   "fonte_id": "erasmusplus-indire",
+   "fonte": "Erasmus+ Italia (INDIRE)",
+   "ente": "Agenzia Nazionale Erasmus+ INDIRE",
+   "blocco": "ue",
+   "territorio": "ue",
+   "pubblicato": "2026-12-16",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 7,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Europa"
+   ],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
    "id": "63211c9b52bb",
    "titolo": "Avviso pubblico per la concessione di contributi ai Centri antiviolenza.",
    "url": "https://www.regione.sicilia.it/la-regione-informa/avviso-pubblico-concessione-contributi-ai-centri-antiviolenza",
@@ -753,6 +822,28 @@
    "note": ""
   },
   {
+   "id": "d9ed942f2308",
+   "titolo": "Avviso POC n. 1/2026 - Programma Operativo Complementare POC 2014/2020 Catalogo Regionale dell’Offerta Formativa - trasmissione DDR Finali",
+   "url": "https://www.regione.sicilia.it/la-regione-informa/avviso-poc-n-12026-programma-operativo-complementare-poc-20142020-catalogo-regionale-offerta-formativa-trasmissione-ddr-finali",
+   "sommario": "Notizie 16 /12/ 2026 Avviso POC n. 1/2026 - Programma Operativo Complementare POC 2014/2020 Catalogo Regionale dell’Offerta Formativa - trasmissione DDR Finali Avviso POC n. 1/2026 - Programma Operativo Complementare POC 2014/2020 Catalogo Regionale dell’Offerta Formativa - trasmissione DDR Finali Leggi di più",
+   "fonte_id": "sic-formazione",
+   "fonte": "Regione Siciliana – Dip. Formazione Professionale",
+   "ente": "Regione Siciliana",
+   "blocco": "regionale",
+   "territorio": "sicilia",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 6,
+   "pertinenza": "media",
+   "categorie": [
+    "Formazione"
+   ],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
    "id": "33488a3b56f1",
    "titolo": "L’educazione degli adulti ha le evidenze. Perché fatica ancora a incidere sulle politiche?",
    "url": "https://www.erasmusplus.it/news/adulti/leducazione-degli-adulti-ha-le-evidenze-perche-fatica-ancora-a-incidere-sulle-politiche/",
@@ -769,6 +860,28 @@
    "pertinenza": "media",
    "categorie": [
     "Formazione",
+    "Europa"
+   ],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "660220aa4dbc",
+   "titolo": "Partecipa alla revisione della Strategia per l’inclusione e la diversità!",
+   "url": "https://agenziagioventu.gov.it/partecipa-alla-revisione-della-strategia-per-linclusione-e-la-diversita/",
+   "sommario": "In vista del prossimo periodo di programmazione, la Commissione europea ha avviato il processo di revisione della Strategia per l’inclusione e la diversità dei programmi Erasmus+ e Corpo europeo di solidarietà, in collaborazione con i rispettivi Centri Risorse SALTO. Il percorso di revisione ha già previsto momenti di confronto e focus group con i responsabili […]",
+   "fonte_id": "agenzia-giovani",
+   "fonte": "Agenzia Nazionale per i Giovani",
+   "ente": "ANG",
+   "blocco": "ue",
+   "territorio": "ue",
+   "pubblicato": "2026-12-16",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 2,
+   "pertinenza": "bassa",
+   "categorie": [
     "Europa"
    ],
    "ultima_visto": "2026-12-16",
@@ -809,6 +922,146 @@
    "scadenza": null,
    "sportello": false,
    "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "d08b7d439ed5",
+   "titolo": "Buoni servizio di assistenza per le persone non autosufficienti 2027",
+   "url": "https://www.lazioeuropa.it/bandi/buoni-servizio-di-assistenza-per-le-persone-non-autosufficienti-2027/",
+   "sommario": "",
+   "fonte_id": "lazio-europa",
+   "fonte": "Lazio Europa – Bandi",
+   "ente": "Regione Lazio",
+   "blocco": "regionale",
+   "territorio": "lazio",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "71c86bec604c",
+   "titolo": "CPI Rieti- Avviso ex art.16 L. 56/87 per n. 1 operaio per il servizio cimiteriale - Comune di Borbona (RI)",
+   "url": "https://www.regione.lazio.it/notizie/lavoro/cpi-rieti-avviso-borbona",
+   "sommario": "CPI Rieti- Avviso ex art.16 L. 56/87 per n. 1 operaio per il servizio cimiteriale - Comune di Borbona (RI) Mansioni di operaio per il servizio cimiteriale, con contratto di lavoro a tempo indeterminato parziale (n.18 ore settimanali) Leggi di più",
+   "fonte_id": "lazio-lavoro",
+   "fonte": "Regione Lazio – Lavoro",
+   "ente": "Regione Lazio",
+   "blocco": "regionale",
+   "territorio": "lazio",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "f20bab4eab6f",
+   "titolo": "Avviso n. 15403 del 16 dicembre 2026",
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-n-15403-del-16-dicembre-2026",
+   "sommario": "",
+   "fonte_id": "mim",
+   "fonte": "Ministero dell'Istruzione e del Merito – Bandi e avvisi",
+   "ente": "MIM",
+   "blocco": "nazionale",
+   "territorio": "nazionale",
+   "pubblicato": "2026-12-16",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "6be0254f0a1d",
+   "titolo": "Brindisi - Aree di crisi industriale (2026)",
+   "url": "https://www.mimit.gov.it/it/incentivi/brindisi-aree-di-crisi-industriale-2026",
+   "sommario": "Brindisi - Aree di crisi industriale (2026) Aiuti per l’area di crisi industriale di Brindisi e dei comuni della Provincia",
+   "fonte_id": "mimit",
+   "fonte": "MIMIT – Incentivi",
+   "ente": "Ministero delle Imprese e del Made in Italy",
+   "blocco": "nazionale",
+   "territorio": "nazionale",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "2c72d6803d90",
+   "titolo": "Graduatoria-I-Sessione_Avviso-6-2026_SS.pdf",
+   "url": "https://www.fonter.it/wp-content/uploads/2026/12/Graduatoria-I-Sessione_Avviso-6-2026_SS.pdf",
+   "sommario": "",
+   "fonte_id": "fonter",
+   "fonte": "Fon.Ter – Avvisi",
+   "ente": "Fon.Ter",
+   "blocco": "fondi",
+   "territorio": "nazionale",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "1e9992f02bdf",
+   "titolo": "Graduatoria-II-Sessione_Avviso-2-2026_KG.pdf",
+   "url": "https://www.fonter.it/wp-content/uploads/2026/12/Graduatoria-II-Sessione_Avviso-2-2026_KG.pdf",
+   "sommario": "",
+   "fonte_id": "fonter",
+   "fonte": "Fon.Ter – Avvisi",
+   "ente": "Fon.Ter",
+   "blocco": "fondi",
+   "territorio": "nazionale",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-16",
+   "prima_visto": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "221f56695f10",
+   "titolo": "AVVISO DDG 3478/26 l.r. 3/12 artt. 4 e 5 - APPROVAZIONE GRADUATORIA DEFINITIVA",
+   "url": "https://www.regione.sicilia.it/la-regione-informa/avviso-ddg-347826-lr-312-artt-4-5-approvazione-graduatoria-definitiva",
+   "sommario": "Notizie 16 /12/ 2026 AVVISO DDG 3478/26 l.r. 3/12 artt. 4 e 5 - APPROVAZIONE GRADUATORIA DEFINITIVA Avviso Pubblico in attuazione della l.r. 3 gennaio 2012, n. 3“Norme per il contrasto e la prevenzione della violenza di genere” – artt. 4 e 5. Leggi di più",
+   "fonte_id": "sic-famiglia",
+   "fonte": "Regione Siciliana – Dip. Famiglia e Politiche Sociali",
+   "ente": "Regione Siciliana",
+   "blocco": "regionale",
+   "territorio": "sicilia",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": -4,
    "pertinenza": "bassa",
    "categorie": [],
    "ultima_visto": "2026-12-16",
@@ -944,7 +1197,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -1076,7 +1329,7 @@
     "Sviluppo locale",
     "Europa"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-11",
    "note": ""
   },
@@ -2067,7 +2320,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-05",
    "note": ""
   },
@@ -2111,7 +2364,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-05",
    "note": ""
   },
@@ -2155,7 +2408,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-05",
    "note": ""
   },
@@ -2555,7 +2808,7 @@
     "Politiche attive",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -2621,7 +2874,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -2732,7 +2985,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -2854,7 +3107,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -2874,7 +3127,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -3108,7 +3361,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-03",
    "note": ""
   },
@@ -3193,7 +3446,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-01",
    "note": ""
   },
@@ -3217,7 +3470,7 @@
     "Terzo settore / sociale",
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-01",
    "note": ""
   },
@@ -3261,7 +3514,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-12-01",
    "note": ""
   },
@@ -3565,7 +3818,7 @@
     "Politiche attive",
     "Europa"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-30",
    "note": ""
   },
@@ -4527,7 +4780,7 @@
     "Formazione",
     "Politiche attive"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -4827,7 +5080,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-24",
    "note": ""
   },
@@ -5938,7 +6191,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -5960,7 +6213,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -5982,7 +6235,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -6184,7 +6437,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -6347,7 +6600,7 @@
     "Formazione",
     "Europa"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-18",
    "note": ""
   },
@@ -6689,7 +6942,7 @@
     "Formazione",
     "Politiche attive"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-11-17",
    "note": ""
   },
@@ -13163,7 +13416,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-10-26",
    "note": ""
   },
@@ -18156,7 +18409,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-10-07",
    "note": ""
   },
@@ -20324,7 +20577,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-28",
    "note": ""
   },
@@ -21685,7 +21938,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-23",
    "note": ""
   },
@@ -23701,7 +23954,7 @@
     "Politiche attive",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -23972,7 +24225,7 @@
     "Sviluppo locale",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24173,7 +24426,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24195,7 +24448,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24954,7 +25207,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25912,7 +26165,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25932,7 +26185,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26112,7 +26365,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26132,7 +26385,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26152,7 +26405,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26172,7 +26425,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26212,7 +26465,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-14",
+   "ultima_visto": "2026-12-16",
    "prima_visto": "2026-09-16",
    "note": ""
   },
