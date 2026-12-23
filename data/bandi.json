@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-22T12:01:29+00:00",
- "totale": 1299,
- "nuovi_oggi": 11,
+ "aggiornato": "2026-12-23T11:51:44+00:00",
+ "totale": 1307,
+ "nuovi_oggi": 8,
  "fonti": [
   {
    "id": "csvnet",
@@ -12,22 +12,22 @@
    "nuovi": 0,
    "via": "html https://www.csvnet.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.2,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.8,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "cantiere-terzo-settore",
    "nome": "Cantiere Terzo Settore",
    "blocco": "aggregatori",
    "stato": "ok",
-   "trovati": 10,
+   "trovati": 5,
    "nuovi": 0,
-   "via": "rss https://www.cantiereterzosettore.it/feed/",
+   "via": "html https://www.cantiereterzosettore.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.0,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 117.8,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "confcooperative-sicilia",
@@ -35,12 +35,12 @@
    "blocco": "aggregatori",
    "stato": "ok",
    "trovati": 2,
-   "nuovi": 1,
+   "nuovi": 0,
    "via": "html https://sicilia.confcooperative.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.5,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.4,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "fasi",
@@ -51,8 +51,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: HTTPError: 502 Server Error: Bad Gateway for url: https://www.fasi.biz/",
-   "controllato": "2026-12-22",
-   "secondi": 44.8,
+   "controllato": "2026-12-23",
+   "secondi": 44.6,
    "ultimo_ok": null
   },
   {
@@ -64,7 +64,7 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: HTTPError: 403 Client Error: Forbidden for url: https://italianonprofit.it/bandi/",
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 8.3,
    "ultimo_ok": null
   },
@@ -77,7 +77,7 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.legacoopsicilia.coop', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.legac",
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 8.1,
    "ultimo_ok": null
   },
@@ -87,25 +87,25 @@
    "blocco": "fondi",
    "stato": "ok",
    "trovati": 18,
-   "nuovi": 1,
+   "nuovi": 0,
    "via": "html https://www.fonter.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.4,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.3,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "fonarcom",
    "nome": "FonARCom – Avvisi",
    "blocco": "fondi",
    "stato": "ok",
-   "trovati": 3,
+   "trovati": 2,
    "nuovi": 0,
    "via": "html https://www.fonarcom.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.1,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 2.2,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "foncoop",
@@ -113,12 +113,12 @@
    "blocco": "fondi",
    "stato": "ok",
    "trovati": 10,
-   "nuovi": 0,
+   "nuovi": 1,
    "via": "rss https://www.foncoop.coop/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.6,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.3,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "fondimpresa",
@@ -129,8 +129,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.fondimpresa.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fondimpresa",
-   "controllato": "2026-12-22",
-   "secondi": 64.6,
+   "controllato": "2026-12-23",
+   "secondi": 64.5,
    "ultimo_ok": "2026-11-08"
   },
   {
@@ -142,8 +142,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 1.0,
+   "controllato": "2026-12-23",
+   "secondi": 0.7,
    "ultimo_ok": null
   },
   {
@@ -151,13 +151,13 @@
    "nome": "Fondoprofessioni – Avvisi",
    "blocco": "fondi",
    "stato": "ok",
-   "trovati": 9,
+   "trovati": 8,
    "nuovi": 0,
    "via": "html https://www.fondoprofessioni.it/",
    "errore": null,
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 3.1,
-   "ultimo_ok": "2026-12-22"
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "forte",
@@ -168,8 +168,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 2.8,
+   "controllato": "2026-12-23",
+   "secondi": 2.9,
    "ultimo_ok": "2026-09-30"
   },
   {
@@ -181,9 +181,9 @@
    "nuovi": 0,
    "via": "html https://www.formatemp.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.1,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.9,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "artes",
@@ -194,8 +194,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 2.7,
+   "controllato": "2026-12-23",
+   "secondi": 2.4,
    "ultimo_ok": null
   },
   {
@@ -207,8 +207,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 5.4,
+   "controllato": "2026-12-23",
+   "secondi": 5.1,
    "ultimo_ok": null
   },
   {
@@ -220,8 +220,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.cassaammende.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.cassaammen",
-   "controllato": "2026-12-22",
-   "secondi": 4.3,
+   "controllato": "2026-12-23",
+   "secondi": 4.2,
    "ultimo_ok": null
   },
   {
@@ -233,9 +233,9 @@
    "nuovi": 0,
    "via": "html https://www.pariopportunita.gov.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 6.7,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 6.2,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "politiche-giovanili",
@@ -246,9 +246,9 @@
    "nuovi": 0,
    "via": "html https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.9,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.6,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "fondazione-con-il-sud",
@@ -259,9 +259,9 @@
    "nuovi": 0,
    "via": "rss https://www.fondazioneconilsud.it/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.6,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.5,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "fondo-repubblica-digitale",
@@ -272,9 +272,9 @@
    "nuovi": 0,
    "via": "rss https://www.fondorepubblicadigitale.it/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.3,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "formez",
@@ -285,7 +285,7 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: SSLError: HTTPSConnectionPool(host='www.formez.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_",
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 9.9,
    "ultimo_ok": null
   },
@@ -298,9 +298,9 @@
    "nuovi": 0,
    "via": "html https://www.inapp.gov.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.9,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.4,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "con-i-bambini",
@@ -311,9 +311,9 @@
    "nuovi": 0,
    "via": "rss https://www.conibambini.org/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.8,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.7,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "invitalia",
@@ -324,8 +324,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://www.invitalia.it/chi-siamo/cosa-facciamo",
-   "controllato": "2026-12-22",
-   "secondi": 6.0,
+   "controllato": "2026-12-23",
+   "secondi": 5.5,
    "ultimo_ok": null
   },
   {
@@ -337,9 +337,9 @@
    "nuovi": 0,
    "via": "html https://www.made-cc.eu/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 5.3,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.5,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "mimit",
@@ -350,9 +350,9 @@
    "nuovi": 0,
    "via": "html https://www.mimit.gov.it/it/incentivi",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.2,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "min-lavoro",
@@ -363,22 +363,22 @@
    "nuovi": 0,
    "via": "html https://www.lavoro.gov.it/notizie",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.5,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "mim",
    "nome": "Ministero dell'Istruzione e del Merito – Bandi e avvisi",
    "blocco": "nazionale",
    "stato": "ok",
-   "trovati": 1,
-   "nuovi": 0,
+   "trovati": 2,
+   "nuovi": 1,
    "via": "html https://www.mim.gov.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 5.9,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 5.5,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "pn-inclusione",
@@ -389,7 +389,7 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://www.lavoro.gov.it/temi-e-priorita/europa-e-fondi-europei/focus-on/pn-inclusione-2021-2027",
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 4.5,
    "ultimo_ok": null
   },
@@ -402,9 +402,9 @@
    "nuovi": 0,
    "via": "html https://www.puntoimpresadigitale.camcom.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.9,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.7,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "sviluppo-lavoro-italia",
@@ -415,9 +415,9 @@
    "nuovi": 0,
    "via": "html https://www.sviluppolavoroitalia.it/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.1,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.2,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "csv-etneo",
@@ -428,8 +428,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 6.1,
+   "controllato": "2026-12-23",
+   "secondi": 6.8,
    "ultimo_ok": "2026-12-01"
   },
   {
@@ -441,8 +441,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.pa.camcom.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pa.camcom.it'",
-   "controllato": "2026-12-22",
-   "secondi": 64.5,
+   "controllato": "2026-12-23",
+   "secondi": 64.7,
    "ultimo_ok": null
   },
   {
@@ -454,8 +454,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectionError: HTTPSConnectionPool(host='www.ct.camcom.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ct.camcom",
-   "controllato": "2026-12-22",
-   "secondi": 5.3,
+   "controllato": "2026-12-23",
+   "secondi": 4.4,
    "ultimo_ok": null
   },
   {
@@ -464,12 +464,12 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 10,
-   "nuovi": 0,
+   "nuovi": 1,
    "via": "rss https://www.cesvop.org/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 0.9,
-   "ultimo_ok": "2026-12-22"
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "euroinfosicilia",
@@ -480,8 +480,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.euroinfosicilia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.euroinf",
-   "controllato": "2026-12-22",
-   "secondi": 128.9,
+   "controllato": "2026-12-23",
+   "secondi": 128.6,
    "ultimo_ok": "2026-12-09"
   },
   {
@@ -493,8 +493,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: ConnectTimeout: HTTPSConnectionPool(host='www.gurs.regione.sicilia.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gu",
-   "controllato": "2026-12-22",
-   "secondi": 64.6,
+   "controllato": "2026-12-23",
+   "secondi": 64.5,
    "ultimo_ok": null
   },
   {
@@ -503,12 +503,12 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 11,
-   "nuovi": 4,
+   "nuovi": 2,
    "via": "html https://www.lazioeuropa.it/bandi/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.8,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.7,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "lazio-innova",
@@ -519,8 +519,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 1.4,
+   "controllato": "2026-12-23",
+   "secondi": 0.6,
    "ultimo_ok": null
   },
   {
@@ -532,9 +532,9 @@
    "nuovi": 0,
    "via": "rss https://www.psrsicilia.it/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.7,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.2,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "lazio-formazione",
@@ -545,9 +545,9 @@
    "nuovi": 0,
    "via": "html https://www.regione.lazio.it/cittadini/formazione",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.8,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.7,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "lazio-lavoro",
@@ -558,9 +558,9 @@
    "nuovi": 0,
    "via": "html https://www.regione.lazio.it/cittadini/lavoro",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.7,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.6,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "sic-attivita-produttive",
@@ -571,8 +571,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 2.1,
+   "controllato": "2026-12-23",
+   "secondi": 1.0,
    "ultimo_ok": "2026-11-25"
   },
   {
@@ -581,12 +581,12 @@
    "blocco": "regionale",
    "stato": "ok",
    "trovati": 2,
-   "nuovi": 2,
+   "nuovi": 0,
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-famiglia-politiche-sociali",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.1,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.1,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "sic-formazione",
@@ -597,9 +597,9 @@
    "nuovi": 0,
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-istruzione-formazione-professionale/dipartimento-formazione-professionale",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.4,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.3,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "sic-lavoro",
@@ -610,9 +610,9 @@
    "nuovi": 0,
    "via": "html https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-famiglia-politiche-sociali-lavoro/dipartimento-lavoro-impiego-orientamento-servizi-attivita-formative",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 2.4,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.0,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "sic-fse",
@@ -623,8 +623,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: pagina letta ma nessun bando riconosciuto",
-   "controllato": "2026-12-22",
-   "secondi": 7.3,
+   "controllato": "2026-12-23",
+   "secondi": 6.8,
    "ultimo_ok": "2026-12-17"
   },
   {
@@ -636,9 +636,9 @@
    "nuovi": 1,
    "via": "rss https://agenziagiovani.it/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 1.4,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 1.1,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "erasmusplus-indire",
@@ -649,9 +649,9 @@
    "nuovi": 2,
    "via": "rss https://www.erasmusplus.it/feed/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 3.5,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 4.6,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "ft-portal",
@@ -662,8 +662,8 @@
    "nuovi": 0,
    "via": null,
    "errore": "ft: HTTPError: 500 Server Error: Internal Server Error for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=%2A%2A%2A&pageSize=100&pageNumber=1",
-   "controllato": "2026-12-22",
-   "secondi": 0.5,
+   "controllato": "2026-12-23",
+   "secondi": 0.4,
    "ultimo_ok": null
   },
   {
@@ -675,7 +675,7 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: HTTPError: 404 Client Error: Not Found for url: https://interreg-euro-med.eu/en/calls/",
-   "controllato": "2026-12-22",
+   "controllato": "2026-12-23",
    "secondi": 6.5,
    "ultimo_ok": null
   },
@@ -688,9 +688,9 @@
    "nuovi": 0,
    "via": "html https://italiamalta.eu/",
    "errore": null,
-   "controllato": "2026-12-22",
-   "secondi": 0.8,
-   "ultimo_ok": "2026-12-22"
+   "controllato": "2026-12-23",
+   "secondi": 0.6,
+   "ultimo_ok": "2026-12-23"
   },
   {
    "id": "interreg-next-med",
@@ -701,12 +701,183 @@
    "nuovi": 0,
    "via": null,
    "errore": "html: SSLError: HTTPSConnectionPool(host='www.enicbcmed.eu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING]",
-   "controllato": "2026-12-22",
-   "secondi": 5.9,
+   "controllato": "2026-12-23",
+   "secondi": 5.3,
    "ultimo_ok": null
   }
  ],
  "bandi": [
+  {
+   "id": "c9200fd4c6e8",
+   "titolo": "Educazione degli adulti e formazione professionale nella Guida Erasmus+ 2027: differenze e sinergie tra i due settori",
+   "url": "https://www.erasmusplus.it/news/formazione-professionale/educazione-degli-adulti-e-formazione-professionale-nella-guida-erasmus-2027-differenze-e-sinergie-tra-i-due-settori/",
+   "sommario": "Estratto dell’articolo pubblicato in prima uscita su EPALE Un adulto che frequenta un percorso di formazione non è necessariamente, per Erasmus+, un discente del settore dell’educazione degli adulti. Se il percorso è di formazione professionale continua, rientra infatti nel settore VET (Vocational Education and Training). Una distinzione che assume particolare interesse in un momento in […] L'articolo Educazione degli adulti e formazione professionale nella Guida Erasmus+ 2027: differenze e sinergie tra i due settori proviene da Erasmusplus .",
+   "fonte_id": "erasmusplus-indire",
+   "fonte": "Erasmus+ Italia (INDIRE)",
+   "ente": "Agenzia Nazionale Erasmus+ INDIRE",
+   "blocco": "ue",
+   "territorio": "ue",
+   "pubblicato": "2026-12-23",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 10,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Europa"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "e9823a6b7869",
+   "titolo": "Pagamento compensativo zone agricole Natura 2000",
+   "url": "https://www.lazioeuropa.it/bandi/pagamento-compensativo-zone-agricole-natura-2000-3/",
+   "sommario": "",
+   "fonte_id": "lazio-europa",
+   "fonte": "Lazio Europa – Bandi",
+   "ente": "Regione Lazio",
+   "blocco": "regionale",
+   "territorio": "lazio",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 4,
+   "pertinenza": "media",
+   "categorie": [
+    "Sviluppo locale"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "c8be446cddc1",
+   "titolo": "Dal Manifesto sul Clima della Generazione Erasmus+ a una piattaforma partecipativa: la proposta di Madalina",
+   "url": "https://www.erasmusplus.it/news/istruzione-superiore/dal-manifesto-sul-clima-della-generazione-erasmus-a-una-piattaforma-partecipativa-la-proposta-di-madalina/",
+   "sommario": "L’articolo è a cura di Madalina Scintee, studentessa magistrale in European and Global studies presso il Dipartimento di Scienze Politiche, Giuridiche e studi Internazionali dell’Università di Padova. Madalina ha partecipato alla TCA di Roma The Erasmus+ Generation for the Earth ed è stata parte della delegazione di studenti e studentesse che hanno presentato e consegnato il […] L'articolo Dal Manifesto sul Clima della Generazione Erasmus+ a una piattaforma partecipativa: la proposta di Madalina proviene da Erasmusplus .",
+   "fonte_id": "erasmusplus-indire",
+   "fonte": "Erasmus+ Italia (INDIRE)",
+   "ente": "Agenzia Nazionale Erasmus+ INDIRE",
+   "blocco": "ue",
+   "territorio": "ue",
+   "pubblicato": "2026-12-22",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 4,
+   "pertinenza": "media",
+   "categorie": [
+    "Europa"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "e85001cf1109",
+   "titolo": "Gara Foncoop per i servizi di salute e sicurezza sul lavoro",
+   "url": "https://www.foncoop.coop/gara-servizi-salute-sicurezza-lavoro/",
+   "sommario": "Foncoop ha pubblicato un avviso pubblico per l’acquisizione di preventivi finalizzato all’eventuale affidamento diretto dei servizi in materia di salute e sicurezza sul lavoro, ai sensi dell’art. 50, comma 1, lett. b), del D.Lgs. n. 36/2023. La scadenza per la presentazione della documentazione è fissata al 15 gennaio 2027, entro e non oltre le ore […] L'articolo Gara Foncoop per i servizi di salute e sicurezza sul lavoro proviene da Foncoop .",
+   "fonte_id": "foncoop",
+   "fonte": "Foncoop",
+   "ente": "Foncoop",
+   "blocco": "fondi",
+   "territorio": "nazionale",
+   "pubblicato": "2026-12-22",
+   "scadenza": "2027-01-15",
+   "sportello": false,
+   "punteggio": 3,
+   "pertinenza": "media",
+   "categorie": [
+    "Digitale / consulenza"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "4ec6e595f5cc",
+   "titolo": "Viaggio nella Memoria 2027 – Call for Participants",
+   "url": "https://agenziagioventu.gov.it/viaggio-nella-memoria-2027-call-for-participants/",
+   "sommario": "Il Ministro per lo Sport e i Giovani, Andrea Abodi, in collaborazione con l’Agenzia Italiana per la Gioventù, promuove e organizza in Austria il Viaggio nella Memoria, attraverso la Struttura di missione per gli eventi nazionali e internazionali, il Dipartimento per le Politiche Giovanili e il Servizio Civile Universale. Il Giorno della Memoria, ricorrenza dedicata […]",
+   "fonte_id": "agenzia-giovani",
+   "fonte": "Agenzia Nazionale per i Giovani",
+   "ente": "ANG",
+   "blocco": "ue",
+   "territorio": "ue",
+   "pubblicato": "2026-12-22",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 3,
+   "pertinenza": "media",
+   "categorie": [
+    "Politiche attive"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "dded58405d75",
+   "titolo": "Quindici metri da scalare insieme: a Palermo la prima parete Speed della Sicilia",
+   "url": "https://www.cesvop.org/quindici-metri-da-scalare-insieme-a-palermo-la-prima-parete-speed-della-sicilia/",
+   "sommario": "Al PalaMangano arriva la prima parete regolamentare di arrampicata veloce dell’isola. Nasce da «ScaliAmo la città», progetto vincitore della democrazia partecipata 2025. L'articolo Quindici metri da scalare insieme: a Palermo la prima parete Speed della Sicilia proviene da CeSVoP .",
+   "fonte_id": "cesvop",
+   "fonte": "CeSVoP – Centro Servizi Volontariato Palermo",
+   "ente": "CeSVoP",
+   "blocco": "regionale",
+   "territorio": "sicilia",
+   "pubblicato": "2026-12-21",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "00e4ca9abbe9",
+   "titolo": "Sostegno zone con svantaggi naturali montagna",
+   "url": "https://www.lazioeuropa.it/bandi/sostegno-zone-con-svantaggi-naturali-montagna-4/",
+   "sommario": "",
+   "fonte_id": "lazio-europa",
+   "fonte": "Lazio Europa – Bandi",
+   "ente": "Regione Lazio",
+   "blocco": "regionale",
+   "territorio": "lazio",
+   "pubblicato": null,
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "454a123d366b",
+   "titolo": "Avviso prot. n. 2880 del 23 dicembre 2026",
+   "url": "https://www.mim.gov.it/web/guest/-/avviso-prot-n-2880-del-23-dicembre-2026",
+   "sommario": "",
+   "fonte_id": "mim",
+   "fonte": "Ministero dell'Istruzione e del Merito – Bandi e avvisi",
+   "ente": "MIM",
+   "blocco": "nazionale",
+   "territorio": "nazionale",
+   "pubblicato": "2026-12-23",
+   "scadenza": null,
+   "sportello": false,
+   "punteggio": 0,
+   "pertinenza": "bassa",
+   "categorie": [],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-23",
+   "note": ""
+  },
   {
    "id": "d84a68427087",
    "titolo": "Avviso importante ai beneficiari: sospensione temporanea dei sistemi informatici Erasmus+ e Corpo europeo di solidarietà dal 23.12.2026 al 04.01.2027",
@@ -726,7 +897,7 @@
     "Digitale / consulenza",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -749,7 +920,7 @@
     "Formazione",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -772,7 +943,7 @@
     "Sviluppo locale",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -794,7 +965,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -816,7 +987,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -836,7 +1007,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -856,7 +1027,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -876,7 +1047,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -896,7 +1067,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -916,7 +1087,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -936,7 +1107,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-22",
    "note": ""
   },
@@ -961,7 +1132,7 @@
     "PA / scuola",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-21",
    "note": ""
   },
@@ -1006,7 +1177,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-21",
    "note": ""
   },
@@ -1049,7 +1220,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-21",
    "note": ""
   },
@@ -1069,7 +1240,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-21",
    "note": ""
   },
@@ -1089,7 +1260,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-21",
    "note": ""
   },
@@ -1111,7 +1282,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-19",
    "note": ""
   },
@@ -1133,7 +1304,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-19",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-19",
    "note": ""
   },
@@ -1153,7 +1324,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-19",
    "note": ""
   },
@@ -1176,7 +1347,7 @@
     "Formazione",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1198,7 +1369,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1221,7 +1392,7 @@
     "Politiche attive",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1235,7 +1406,7 @@
    "ente": "CeSVoP",
    "blocco": "regionale",
    "territorio": "sicilia",
-   "pubblicato": "2026-12-17",
+   "pubblicato": "2026-12-23",
    "scadenza": null,
    "sportello": false,
    "punteggio": 3,
@@ -1243,7 +1414,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1265,7 +1436,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1345,7 +1516,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1365,7 +1536,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-18",
    "note": ""
   },
@@ -1389,7 +1560,7 @@
     "Politiche attive",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-17",
    "note": ""
   },
@@ -1411,7 +1582,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-17",
    "note": ""
   },
@@ -1495,7 +1666,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-17",
    "note": ""
   },
@@ -1515,7 +1686,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-17",
    "note": ""
   },
@@ -1529,7 +1700,7 @@
    "ente": "Unioncamere – PID",
    "blocco": "nazionale",
    "territorio": "nazionale",
-   "pubblicato": null,
+   "pubblicato": "2026-12-23",
    "scadenza": "2026-12-23",
    "sportello": false,
    "punteggio": 15,
@@ -1538,7 +1709,7 @@
     "Formazione",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1561,7 +1732,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1607,7 +1778,7 @@
     "Formazione",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1651,7 +1822,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1674,7 +1845,7 @@
     "Formazione",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1696,7 +1867,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1716,7 +1887,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1736,7 +1907,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1756,7 +1927,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1776,7 +1947,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1816,7 +1987,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1836,7 +2007,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1856,7 +2027,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-16",
    "note": ""
   },
@@ -1899,7 +2070,7 @@
     "Terzo settore / sociale",
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -1921,7 +2092,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -1943,7 +2114,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -1965,7 +2136,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -1987,7 +2158,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -2031,7 +2202,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -2051,7 +2222,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-14",
    "note": ""
   },
@@ -2074,7 +2245,7 @@
     "Politiche attive",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-12",
    "note": ""
   },
@@ -2141,7 +2312,7 @@
     "Sviluppo locale",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-11",
    "note": ""
   },
@@ -2184,7 +2355,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2231,7 +2402,7 @@
     "Sviluppo locale",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2255,7 +2426,7 @@
     "Sviluppo locale",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2279,7 +2450,7 @@
     "Digitale / consulenza",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2348,7 +2519,7 @@
     "PA / scuola",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2370,7 +2541,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2392,7 +2563,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-10",
    "note": ""
   },
@@ -2520,7 +2691,7 @@
     "Terzo settore / sociale",
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-09",
    "note": ""
   },
@@ -2731,7 +2902,7 @@
     "Terzo settore / sociale",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-07",
    "note": ""
   },
@@ -2754,7 +2925,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-07",
    "note": ""
   },
@@ -2778,7 +2949,7 @@
     "Sviluppo locale",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-07",
    "note": ""
   },
@@ -2844,7 +3015,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-07",
    "note": ""
   },
@@ -2866,7 +3037,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-07",
    "note": ""
   },
@@ -3198,7 +3369,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-05",
    "note": ""
   },
@@ -3345,7 +3516,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-05",
    "note": ""
   },
@@ -3573,7 +3744,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -3620,7 +3791,7 @@
     "Politiche attive",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -3664,7 +3835,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -3709,7 +3880,7 @@
     "PA / scuola",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -3939,7 +4110,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-04",
    "note": ""
   },
@@ -4173,7 +4344,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-03",
    "note": ""
   },
@@ -4213,8 +4384,58 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "8becb2005123",
+   "titolo": "Bando strutture residenziali per detenuti adulti anche per il Terzo settore Il Ministero della Giustizia riapre i termini per l'elenco delle strutture di accoglienza e reinserimento sociale delle persone detenute adulte. Scadenza per presentare la domanda al 30 dicembre 2026",
+   "url": "https://www.cantiereterzosettore.it/bando-strutture-residenziali-per-detenuti-adulti-anche-per-il-terzo-settore/",
+   "sommario": "5 per mille 2026, pubblicati gli elenchi degli enti ammessi ed esclusi Oltre 81mila organizzazioni ammesse e quasi 10.700 escluse dal beneficio. Il Ministero del Lavoro pubblicherà nuovi elenchi aggiornati per tenere conto dei procedimenti ancora in corso Comunicazione erogazioni liberali 2026: obbligo entro il 16 marzo 2027 Si estende a tutti gli enti del Terzo settore l’obbligo di comunicazione all’Agenzia delle entrate. Attenzione alla gestione privacy e diritto di opposizione entro il 31 dicembre 2026 Una guida per prepararsi ai controlli del Terzo settore Il 28 gennaio alle ore 17 sui canali youtube e facebook di Cantiere terzo settore, la presentazione di uno strumento per accompagnare",
+   "fonte_id": "cantiere-terzo-settore",
+   "fonte": "Cantiere Terzo Settore",
+   "ente": "Cantiere Terzo Settore",
+   "blocco": "aggregatori",
+   "territorio": "nazionale",
+   "pubblicato": "2026-11-30",
+   "scadenza": "2027-03-16",
+   "sportello": false,
+   "punteggio": 18,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Politiche attive",
+    "Terzo settore / sociale",
+    "Digitale / consulenza"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-01",
+   "note": ""
+  },
+  {
+   "id": "3554a5fa09a0",
+   "titolo": "Dicembre 2026: le principali scadenze per gli enti non profit Contributi, Iva, Imu, modello Uniemens e acquisti intracomunitari: gli ultimi adempimenti dell'anno da segnare in agenda secondo lo “Scadenziario 2026” realizzato da Cantiere Terzo Settore insieme a CSVnet Lombardia e Cesvot",
+   "url": "https://www.cantiereterzosettore.it/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/",
+   "sommario": "5 per mille 2026, pubblicati gli elenchi degli enti ammessi ed esclusi Oltre 81mila organizzazioni ammesse e quasi 10.700 escluse dal beneficio. Il Ministero del Lavoro pubblicherà nuovi elenchi aggiornati per tenere conto dei procedimenti ancora in corso Comunicazione erogazioni liberali 2026: obbligo entro il 16 marzo 2027 Si estende a tutti gli enti del Terzo settore l’obbligo di comunicazione all’Agenzia delle entrate. Attenzione alla gestione privacy e diritto di opposizione entro il 31 dicembre 2026 Una guida per prepararsi ai controlli del Terzo settore Il 28 gennaio alle ore 17 sui canali youtube e facebook di Cantiere terzo settore, la presentazione di uno strumento per accompagnare",
+   "fonte_id": "cantiere-terzo-settore",
+   "fonte": "Cantiere Terzo Settore",
+   "ente": "Cantiere Terzo Settore",
+   "blocco": "aggregatori",
+   "territorio": "nazionale",
+   "pubblicato": "2026-11-30",
+   "scadenza": "2027-03-16",
+   "sportello": false,
+   "punteggio": 15,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Politiche attive",
+    "Terzo settore / sociale",
+    "Digitale / consulenza"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-12-01",
    "note": ""
   },
   {
@@ -4237,28 +4458,6 @@
     "Digitale / consulenza"
    ],
    "ultima_visto": "2026-12-10",
-   "prima_visto": "2026-12-01",
-   "note": ""
-  },
-  {
-   "id": "8becb2005123",
-   "titolo": "Bando strutture residenziali per detenuti adulti anche per il Terzo settore",
-   "url": "https://www.cantiereterzosettore.it/bando-strutture-residenziali-per-detenuti-adulti-anche-per-il-terzo-settore/",
-   "sommario": "Il Ministero della Giustizia riapre i termini per l'elenco delle strutture di accoglienza e reinserimento sociale delle persone detenute adulte. Scadenza per presentare la domanda al 30 dicembre 2026 L'articolo Bando strutture residenziali per detenuti adulti anche per il Terzo settore proviene da Cantiere Terzo Settore .",
-   "fonte_id": "cantiere-terzo-settore",
-   "fonte": "Cantiere Terzo Settore",
-   "ente": "Cantiere Terzo Settore",
-   "blocco": "aggregatori",
-   "territorio": "nazionale",
-   "pubblicato": "2026-11-30",
-   "scadenza": "2026-12-30",
-   "sportello": false,
-   "punteggio": 9,
-   "pertinenza": "alta",
-   "categorie": [
-    "Terzo settore / sociale"
-   ],
-   "ultima_visto": "2026-12-22",
    "prima_visto": "2026-12-01",
    "note": ""
   },
@@ -4304,29 +4503,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
-   "prima_visto": "2026-12-01",
-   "note": ""
-  },
-  {
-   "id": "3554a5fa09a0",
-   "titolo": "Dicembre 2026: le principali scadenze per gli enti non profit",
-   "url": "https://www.cantiereterzosettore.it/dicembre-2026-le-principali-scadenze-per-gli-enti-non-profit/",
-   "sommario": "Contributi, Iva, Imu, modello Uniemens e acquisti intracomunitari: gli ultimi adempimenti dell'anno da segnare in agenda secondo lo “Scadenziario 2026” realizzato da Cantiere Terzo Settore insieme a CSVnet Lombardia e Cesvot L'articolo Dicembre 2026: le principali scadenze per gli enti non profit proviene da Cantiere Terzo Settore .",
-   "fonte_id": "cantiere-terzo-settore",
-   "fonte": "Cantiere Terzo Settore",
-   "ente": "Cantiere Terzo Settore",
-   "blocco": "aggregatori",
-   "territorio": "nazionale",
-   "pubblicato": "2026-11-30",
-   "scadenza": null,
-   "sportello": false,
-   "punteggio": 3,
-   "pertinenza": "media",
-   "categorie": [
-    "Terzo settore / sociale"
-   ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-12-01",
    "note": ""
   },
@@ -4517,7 +4694,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-30",
    "note": ""
   },
@@ -4563,7 +4740,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-30",
    "note": ""
   },
@@ -4730,7 +4907,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-30",
    "note": ""
   },
@@ -5449,7 +5626,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-26",
    "note": ""
   },
@@ -5469,7 +5646,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-26",
    "note": ""
   },
@@ -5509,7 +5686,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-26",
    "note": ""
   },
@@ -5592,7 +5769,7 @@
     "Formazione",
     "Politiche attive"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -5700,7 +5877,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -5742,7 +5919,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -5762,7 +5939,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -5782,7 +5959,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-25",
    "note": ""
   },
@@ -6116,7 +6293,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-24",
    "note": ""
   },
@@ -6830,6 +7007,31 @@
    "note": ""
   },
   {
+   "id": "32d0a083eef6",
+   "titolo": "Ritiro gratuito gel igienizzante: avviso anche per enti del Terzo settore Online una manifestazione di interesse per il ritiro gratuito di taniche da 5 litri acquistate durante l’emergenza Covid-19. Domande entro 15 giorni dalla pubblicazione dell’avviso del Commissario straordinario",
+   "url": "https://www.cantiereterzosettore.it/ritiro-gratuito-gel-igienizzante-avviso-anche-per-enti-del-terzo-settore/",
+   "sommario": "5 per mille 2026, pubblicati gli elenchi degli enti ammessi ed esclusi Oltre 81mila organizzazioni ammesse e quasi 10.700 escluse dal beneficio. Il Ministero del Lavoro pubblicherà nuovi elenchi aggiornati per tenere conto dei procedimenti ancora in corso Comunicazione erogazioni liberali 2026: obbligo entro il 16 marzo 2027 Si estende a tutti gli enti del Terzo settore l’obbligo di comunicazione all’Agenzia delle entrate. Attenzione alla gestione privacy e diritto di opposizione entro il 31 dicembre 2026 Una guida per prepararsi ai controlli del Terzo settore Il 28 gennaio alle ore 17 sui canali youtube e facebook di Cantiere terzo settore, la presentazione di uno strumento per accompagnare",
+   "fonte_id": "cantiere-terzo-settore",
+   "fonte": "Cantiere Terzo Settore",
+   "ente": "Cantiere Terzo Settore",
+   "blocco": "aggregatori",
+   "territorio": "nazionale",
+   "pubblicato": "2026-11-19",
+   "scadenza": "2027-03-16",
+   "sportello": false,
+   "punteggio": 15,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Politiche attive",
+    "Terzo settore / sociale",
+    "Digitale / consulenza"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-11-19",
+   "note": ""
+  },
+  {
    "id": "8da2a2685795",
    "titolo": "Individuazione di soggetti interessati a erogare interventi di formazione nell’ambito di contratti di apprendistato professionalizzante – III edizione",
    "url": "https://www.lazioeuropa.it/bandi/individuazione-di-soggetti-interessati-a-erogare-interventi-di-formazione-nellambito-di-contratti-di-apprendistato-professionalizzante-iii-edizione/",
@@ -6847,7 +7049,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -6894,28 +7096,6 @@
     "Europa"
    ],
    "ultima_visto": "2026-11-23",
-   "prima_visto": "2026-11-19",
-   "note": ""
-  },
-  {
-   "id": "32d0a083eef6",
-   "titolo": "Ritiro gratuito gel igienizzante: avviso anche per enti del Terzo settore",
-   "url": "https://www.cantiereterzosettore.it/ritiro-gratuito-gel-igienizzante-avviso-anche-per-enti-del-terzo-settore/",
-   "sommario": "Online una manifestazione di interesse per il ritiro gratuito di taniche da 5 litri acquistate durante l’emergenza Covid-19. Domande entro 15 giorni dalla pubblicazione dell’avviso del Commissario straordinario L'articolo Ritiro gratuito gel igienizzante: avviso anche per enti del Terzo settore proviene da Cantiere Terzo Settore .",
-   "fonte_id": "cantiere-terzo-settore",
-   "fonte": "Cantiere Terzo Settore",
-   "ente": "Cantiere Terzo Settore",
-   "blocco": "aggregatori",
-   "territorio": "nazionale",
-   "pubblicato": "2026-11-19",
-   "scadenza": null,
-   "sportello": false,
-   "punteggio": 6,
-   "pertinenza": "media",
-   "categorie": [
-    "Terzo settore / sociale"
-   ],
-   "ultima_visto": "2026-12-20",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -7070,7 +7250,7 @@
     "Digitale / consulenza",
     "PA / scuola"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -7272,7 +7452,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -7292,7 +7472,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-19",
    "note": ""
   },
@@ -7415,7 +7595,7 @@
     "Formazione",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-18",
    "note": ""
   },
@@ -7438,7 +7618,7 @@
     "Politiche attive",
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-18",
    "note": ""
   },
@@ -7711,7 +7891,7 @@
    "categorie": [
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-17",
    "note": ""
   },
@@ -7757,7 +7937,7 @@
     "Formazione",
     "Politiche attive"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-17",
    "note": ""
   },
@@ -8565,7 +8745,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-16",
    "note": ""
   },
@@ -8738,7 +8918,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-13",
    "note": ""
   },
@@ -9495,7 +9675,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-12",
    "note": ""
   },
@@ -9675,7 +9855,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-11",
    "note": ""
   },
@@ -9932,7 +10112,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-10",
    "note": ""
   },
@@ -10416,7 +10596,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-08",
    "note": ""
   },
@@ -10476,7 +10656,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-07",
    "note": ""
   },
@@ -10499,7 +10679,7 @@
     "Formazione",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-06",
    "note": ""
   },
@@ -11861,7 +12041,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-03",
    "note": ""
   },
@@ -12186,7 +12366,7 @@
     "Terzo settore / sociale",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-02",
    "note": ""
   },
@@ -12298,7 +12478,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-11-02",
    "note": ""
   },
@@ -12646,7 +12826,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-31",
    "note": ""
   },
@@ -14231,7 +14411,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-26",
    "note": ""
   },
@@ -14529,7 +14709,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-23",
    "note": ""
   },
@@ -14695,7 +14875,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-23",
    "note": ""
   },
@@ -14944,7 +15124,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -14988,7 +15168,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -15032,7 +15212,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -15282,7 +15462,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -15302,7 +15482,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -15342,7 +15522,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -15362,7 +15542,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-22",
    "note": ""
   },
@@ -16327,7 +16507,7 @@
     "Formazione",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-17",
    "note": ""
   },
@@ -17454,7 +17634,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-14",
    "note": ""
   },
@@ -17955,7 +18135,7 @@
     "Politiche attive",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-12",
    "note": ""
   },
@@ -18208,7 +18388,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-12",
    "note": ""
   },
@@ -19224,7 +19404,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-07",
    "note": ""
   },
@@ -19431,7 +19611,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-06",
    "note": ""
   },
@@ -19849,7 +20029,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-05",
    "note": ""
   },
@@ -20268,7 +20448,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-02",
    "note": ""
   },
@@ -20288,7 +20468,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-10-02",
    "note": ""
   },
@@ -20712,7 +20892,7 @@
     "Politiche attive",
     "PA / scuola"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-30",
    "note": ""
   },
@@ -21392,7 +21572,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-28",
    "note": ""
   },
@@ -21942,6 +22122,31 @@
    "note": ""
   },
   {
+   "id": "1de639110615",
+   "titolo": "Il Fondo di garanzia apre anche al Terzo settore La misura, già sperimentata durante la pandemia, diventa strutturale per Ets ed enti religiosi grazie a un’apposita sezione speciale con una dotazione di 10 milioni di euro che potrà attivare finanziamenti fino a circa 160 milioni di euro",
+   "url": "https://www.cantiereterzosettore.it/il-fondo-di-garanzia-apre-anche-al-terzo-settore/",
+   "sommario": "5 per mille 2026, pubblicati gli elenchi degli enti ammessi ed esclusi Oltre 81mila organizzazioni ammesse e quasi 10.700 escluse dal beneficio. Il Ministero del Lavoro pubblicherà nuovi elenchi aggiornati per tenere conto dei procedimenti ancora in corso Comunicazione erogazioni liberali 2026: obbligo entro il 16 marzo 2027 Si estende a tutti gli enti del Terzo settore l’obbligo di comunicazione all’Agenzia delle entrate. Attenzione alla gestione privacy e diritto di opposizione entro il 31 dicembre 2026 Una guida per prepararsi ai controlli del Terzo settore Il 28 gennaio alle ore 17 sui canali youtube e facebook di Cantiere terzo settore, la presentazione di uno strumento per accompagnare",
+   "fonte_id": "cantiere-terzo-settore",
+   "fonte": "Cantiere Terzo Settore",
+   "ente": "Cantiere Terzo Settore",
+   "blocco": "aggregatori",
+   "territorio": "nazionale",
+   "pubblicato": "2026-09-23",
+   "scadenza": "2027-03-16",
+   "sportello": false,
+   "punteggio": 18,
+   "pertinenza": "alta",
+   "categorie": [
+    "Formazione",
+    "Politiche attive",
+    "Terzo settore / sociale",
+    "Digitale / consulenza"
+   ],
+   "ultima_visto": "2026-12-23",
+   "prima_visto": "2026-09-24",
+   "note": ""
+  },
+  {
    "id": "25453c903a4b",
    "titolo": "L’Agenzia Erasmus+ INDIRE al Salone dello Studente: scopri le opportunità di mobilità internazionale",
    "url": "https://www.erasmusplus.it/news/istruzione-superiore/lagenzia-erasmus-indire-al-salone-dello-studente-scopri-le-opportunita-di-mobilita-internazionale/",
@@ -22029,28 +22234,6 @@
     "Politiche attive"
    ],
    "ultima_visto": "2026-09-29",
-   "prima_visto": "2026-09-24",
-   "note": ""
-  },
-  {
-   "id": "1de639110615",
-   "titolo": "Il Fondo di garanzia apre anche al Terzo settore La misura, già sperimentata durante la pandemia, diventa strutturale per Ets ed enti religiosi grazie a un’apposita sezione speciale con una dotazione di 10 milioni di euro che potrà attivare finanziamenti fino a circa 160 milioni di euro",
-   "url": "https://www.cantiereterzosettore.it/il-fondo-di-garanzia-apre-anche-al-terzo-settore/",
-   "sommario": "Un ente del Terzo settore di natura associativa non può denominarsi “Fondazione” Lo ha chiarito il Ministero del Lavoro in una nota in risposta a un quesito sottoposto dagli Uffici Runts del Molise, con l’obiettivo di tutelare la corrispondenza oggettiva tra ciò che viene dichiarato o rappresentato e la verità dei fatti Tutto il registro unico nazionale del Terzo settore, passo dopo passo Una sezione navigabile e una guida scaricabile (anche in versione pocket) per accompagnare enti e operatori, dagli adempimenti iniziali al deposito del bilancio, realizzata da Cantiere terzo settore, Celivo e CSVnet Lombardia Ecco la situazione dei pagamenti del 5 per mille 2025 Erogati complessivamente olt",
-   "fonte_id": "cantiere-terzo-settore",
-   "fonte": "Cantiere Terzo Settore",
-   "ente": "Cantiere Terzo Settore",
-   "blocco": "aggregatori",
-   "territorio": "nazionale",
-   "pubblicato": "2026-09-23",
-   "scadenza": null,
-   "sportello": false,
-   "punteggio": 9,
-   "pertinenza": "alta",
-   "categorie": [
-    "Terzo settore / sociale"
-   ],
-   "ultima_visto": "2026-12-19",
    "prima_visto": "2026-09-24",
    "note": ""
   },
@@ -22753,7 +22936,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-23",
    "note": ""
   },
@@ -23661,7 +23844,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-18",
    "note": ""
   },
@@ -23681,7 +23864,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-18",
    "note": ""
   },
@@ -23701,7 +23884,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-18",
    "note": ""
   },
@@ -24061,7 +24244,7 @@
     "Politiche attive",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24180,7 +24363,7 @@
     "Formazione",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24769,7 +24952,7 @@
     "Politiche attive",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -24994,7 +25177,7 @@
     "Formazione",
     "Terzo settore / sociale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25040,7 +25223,7 @@
     "Sviluppo locale",
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25108,7 +25291,7 @@
    "categorie": [
     "Politiche attive"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25241,7 +25424,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25263,7 +25446,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25352,7 +25535,7 @@
    "categorie": [
     "Formazione"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25643,7 +25826,7 @@
     "Formazione",
     "PA / scuola"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -25779,7 +25962,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26022,7 +26205,7 @@
    "categorie": [
     "Digitale / consulenza"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26242,7 +26425,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26264,7 +26447,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26286,7 +26469,7 @@
    "categorie": [
     "Sviluppo locale"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26308,7 +26491,7 @@
    "categorie": [
     "Europa"
    ],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26434,7 +26617,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26640,7 +26823,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26660,7 +26843,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26680,7 +26863,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26820,7 +27003,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26840,7 +27023,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -26980,7 +27163,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27000,7 +27183,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27040,7 +27223,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27060,7 +27243,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27080,7 +27263,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27100,7 +27283,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27180,7 +27363,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27200,7 +27383,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27220,7 +27403,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27240,7 +27423,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27280,7 +27463,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27540,7 +27723,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27560,7 +27743,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27580,7 +27763,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27720,7 +27903,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27740,7 +27923,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
@@ -27920,7 +28103,7 @@
    "punteggio": 0,
    "pertinenza": "bassa",
    "categorie": [],
-   "ultima_visto": "2026-12-22",
+   "ultima_visto": "2026-12-23",
    "prima_visto": "2026-09-16",
    "note": ""
   },
